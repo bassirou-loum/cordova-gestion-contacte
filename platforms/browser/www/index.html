@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self' data: gap: http://localhost http://localhost:3000 https://ssl.gstatic.com https://code.jquery.com 'unsafe-eval' 'unsafe-inline';
+                   connect-src 'self' http://localhost http://localhost:3000;
+                   style-src 'self' 'unsafe-inline' https://code.jquery.com;
+                   script-src 'self' 'unsafe-inline' https://code.jquery.com;
+                   media-src *;
+                   img-src 'self' data: content:;">
+    <title>ContacTel</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <!-- ================================ -->
+    <!--  PAGE 1 : Liste des contacts     -->
+    <!-- ================================ -->
+    <div id="homePage" data-role="page">
+        <div data-role="header">
+            <h1>ContacTel</h1>
+            <a id="btn-refresh" href="#"
+               data-icon="refresh" data-iconpos="notext" class="ui-btn-left">
+                Actualiser
+            </a>
+            <a href="#addPage" data-transition="slide"
+               data-icon="plus" data-iconpos="notext" class="ui-btn-right">
+                Ajouter
+            </a>
+        </div>
+        <div role="main" class="ui-content">
+            <p id="contact-count" class="contact-count"></p>
+            <ul id="contactList"
+                data-role="listview"
+                data-inset="true"
+                data-filter="true"
+                data-filter-placeholder="Rechercher un contact…">
+                <li id="loading-item"><p style="text-align:center">Chargement…</p></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ================================ -->
+    <!--  PAGE 2 : Détails du contact     -->
+    <!-- ================================ -->
+    <div id="profilePage" data-role="page">
+        <div data-role="header">
+            <a href="#homePage" class="ui-btn-left" data-icon="home">Retour</a>
+            <h1>Détails</h1>
+        </div>
+        <div role="main" class="ui-content">
+            <!-- Rempli dynamiquement par renderContactDetail() -->
+        </div>
+    </div>
+
+    <!-- ================================ -->
+    <!--  PAGE 3 : Ajouter un contact     -->
+    <!-- ================================ -->
+    <div id="addPage" data-role="page">
+        <div data-role="header">
+            <a href="#homePage" class="ui-btn-left" data-icon="arrow-l">Retour</a>
+            <h1>Nouveau contact</h1>
+        </div>
+        <div role="main" class="ui-content">
+            <form id="addForm">
+                <div data-role="fieldcontain">
+                    <label for="input-nom">Nom <span class="required">*</span></label>
+                    <input type="text" id="input-nom" placeholder="Prénom Nom" required>
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="input-tel">Téléphone</label>
+                    <input type="tel" id="input-tel" placeholder="+221 77 000 00 00">
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="input-email">Email</label>
+                    <input type="email" id="input-email" placeholder="exemple@mail.com">
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="input-adresse">Adresse</label>
+                    <input type="text" id="input-adresse" placeholder="Ville, Pays">
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="input-entreprise">Entreprise</label>
+                    <input type="text" id="input-entreprise" placeholder="Nom de l'entreprise">
+                </div>
+                <button type="submit"
+                        class="ui-btn ui-btn-b ui-icon-check ui-btn-icon-left">
+                    Enregistrer
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="cordova.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

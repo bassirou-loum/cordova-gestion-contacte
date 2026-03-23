@@ -1,0 +1,12 @@
+{
+  "background_color": "#FFF",
+  "display": "standalone",
+  "name": "GestionContacts",
+  "short_name": "GestionContacts",
+  "version": "com.gestion.contacts",
+  "description": "Application de gestion de contacts",
+  "author": "Développeur",
+  "icons": [],
+  "start_url": "index.html",
+  "theme_color": "#2980b9"
+}

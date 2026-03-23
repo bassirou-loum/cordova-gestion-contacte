@@ -1,0 +1,114 @@
+/* ─── Avatar dans la liste ───────────────────────────────────────────────── */
+.avatar-jqm {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    float: left;
+    margin: 4px 12px 4px 0;
+}
+
+/* ─── Avatar grand (page détail) ─────────────────────────────────────────── */
+.avatar-large {
+    display: flex;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: 700;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* ─── Correction hauteur li avec avatar ──────────────────────────────────── */
+#contactList li a {
+    min-height: 54px;
+}
+
+/* ─── Étoile favori dans la liste ────────────────────────────────────────── */
+.fav-star {
+    color: #f39c12;
+    font-size: 0.85em;
+}
+
+/* ─── Badge compteur de contacts ─────────────────────────────────────────── */
+.contact-count {
+    text-align: center;
+    color: #888;
+    font-size: 0.85em;
+    margin: 4px 0 8px;
+}
+
+/* ─── En-tête page détail ────────────────────────────────────────────────── */
+.profile-header {
+    text-align: center;
+    padding: 20px 0 10px;
+}
+
+.profile-header h2 {
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+/* ─── Bouton favori ──────────────────────────────────────────────────────── */
+.fav-btn {
+    display: inline-block;
+    padding: 6px 16px;
+    border: 2px solid #f39c12;
+    border-radius: 20px;
+    background: transparent;
+    color: #f39c12;
+    font-size: 0.9em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.fav-btn--active {
+    background: #f39c12;
+    color: #fff;
+}
+
+/* ─── Zone actions (supprimer) ───────────────────────────────────────────── */
+.profile-actions {
+    padding: 12px 16px 24px;
+}
+
+/* ─── Toast notification ─────────────────────────────────────────────────── */
+.app-toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    min-width: 220px;
+    max-width: 80vw;
+    padding: 12px 20px;
+    border-radius: 24px;
+    color: #fff;
+    font-size: 0.9em;
+    font-weight: 600;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 9999;
+    pointer-events: none;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+}
+
+.app-toast--visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.app-toast--success { background: #2ecc71; }
+.app-toast--error   { background: #e74c3c; }
+.app-toast--info    { background: #3498db; }
+
+/* ─── Champ requis ───────────────────────────────────────────────────────── */
+.required {
+    color: #e74c3c;
+}

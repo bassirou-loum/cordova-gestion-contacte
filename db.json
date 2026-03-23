@@ -1,0 +1,68 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "nom": "Amadou Diallo",
+      "telephone": "+221 77 123 45 67",
+      "email": "amadou.diallo@gmail.com",
+      "adresse": "Almadies, Dakar",
+      "entreprise": "Sonatel"
+    },
+    {
+      "id": 2,
+      "nom": "Fatou Ndiaye",
+      "telephone": "+221 76 987 65 43",
+      "email": "fatou.ndiaye@orange.sn",
+      "adresse": "Plateau, Dakar",
+      "entreprise": "CBAO Groupe Attijariwafa"
+    },
+    {
+      "id": 3,
+      "nom": "Ibrahima Sow",
+      "telephone": "+221 70 234 56 78",
+      "email": "ibrahima.sow@gmail.com",
+      "adresse": "Médina, Dakar",
+      "entreprise": "SENELEC"
+    },
+    {
+      "id": 4,
+      "nom": "Mariama Ba",
+      "telephone": "+221 78 345 67 89",
+      "email": "mariama.ba@yahoo.fr",
+      "adresse": "Thiès, Sénégal",
+      "entreprise": "Ministère de l'Éducation"
+    },
+    {
+      "id": 5,
+      "nom": "Ousmane Sarr",
+      "telephone": "+221 77 456 78 90",
+      "email": "ousmane.sarr@gmail.com",
+      "adresse": "Saint-Louis, Sénégal",
+      "entreprise": ""
+    },
+    {
+      "id": 6,
+      "nom": "Aissatou Diop",
+      "telephone": "+221 76 567 89 01",
+      "email": "aissatou.diop@hotmail.com",
+      "adresse": "Ziguinchor, Sénégal",
+      "entreprise": "Ecobank Sénégal"
+    },
+    {
+      "id": 7,
+      "nom": "Cheikh Mbaye",
+      "telephone": "+221 70 678 90 12",
+      "email": "cheikh.mbaye@gmail.com",
+      "adresse": "Kaolack, Sénégal",
+      "entreprise": "Groupe Kirène"
+    },
+    {
+      "id": 8,
+      "nom": "Ndéye Fall",
+      "telephone": "+221 78 789 01 23",
+      "email": "ndeye.fall@orange.sn",
+      "adresse": "Pikine, Dakar",
+      "entreprise": ""
+    }
+  ]
+}
